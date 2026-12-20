@@ -4,6 +4,8 @@
 
 ### BSSE Student · Flutter, Python & Web Developer · Pakistan 🇵🇰
 
+**Mudassir Ghazi (marwat-12) on GitHub** — BSSE student from Islamabad, Pakistan.
+
 I build practical software — from real-time multiplayer games and mobile apps
 to security tools, database systems, and network labs.
 
